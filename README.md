@@ -6,7 +6,7 @@
     src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHVzYmF1YnByeW13bTI2aHVpNnM2eGQ5ZWRoN281OTE0aDFraG5pbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/14t91QH2dEv9sI/giphy.gif"
     width="350"
   />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=C792EA&center=true&vCenter=true&width=700&lines=%E2%98%85Frontend+Developer%E2%98%85++++++++%E2%99%A1Anime+Powered%E2%99%A1++++++++Simply+Fun%F0%9F%92%85%20" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=C792EA&center=true&vCenter=true&width=700&lines=%E2%98%85Frontend%E2%98%85++++++++%E2%99%A1Anime+Powered%E2%99%A1++++++++Tale+teller%F0%9F%A7%9A" />
 </div>
 
 <!--
